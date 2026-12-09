@@ -128,7 +128,7 @@
                                 <span>Significant & Decimal Places</span>
                             </div>
                             <ul class="topic-menu">
-                                <li><a href="#definition" class="active"><i class="fas fa-chevron-right"></i> Introduction</a></li>
+                                <li><a href="#introduction" class="active"><i class="fas fa-chevron-right"></i> Introduction</a></li>
                                 <li><a href="#significant-figures"><i class="fas fa-chevron-right"></i> Significant Figures</a></li>
                                 <li><a href="#decimal-places"><i class="fas fa-chevron-right"></i> Decimal Places</a></li>
                             </ul>
@@ -165,478 +165,1770 @@
                         </nav>
 
                         <!-- Definition Section -->
-                        <section id="definition" class="lesson-section">
-                            <h2 class="section-title">
-                                <i class="fas fa-book-open"></i> Introduction
-                            </h2>
-                            
-                            <div class="concept-box">
-                                <p>
-                                    <strong>Significant figures</strong> and <strong>decimal places</strong> are important concepts in mathematics that help us express numbers with appropriate precision. They are used in various fields including science, engineering, and finance where exact values are needed.
-                                </p>
-                                <p>
-                                    In this lesson, we will learn how to:
-                                </p>
-                                <ol>
-                                    <li>Express any given integer to a given number of significant figures</li>
-                                    <li>Express a given decimal to two or three decimal places</li>
-                                </ol>
-                            </div>
+                        <section id="introduction" class="lesson-section">
+                            <details class="lesson-section quick-test-section" open>
+                                <summary>
+                                    <h2 class="section-title">
+                                        <i class="fas fa-book-open"></i> Introduction
+                                    </h2>
+                                </summary>
+                                
+                                <div class="concept-box">
+                                    <p>While both concepts deal with precision, they serve different purposes:</p>
+                                    <ul>
+                                        <li><strong>Significant figures</strong> count all meaningful digits in a number, regardless of decimal point position</li>
+                                        <li><strong>Decimal places</strong> count only digits after the decimal point</li>
+                                    </ul>
+                                    <p>
+                                        In this lesson, we will learn how to:
+                                    </p>
+                                    <ol>
+                                        <li>Express integers to a specified number of significant figures</li>
+                                        <li>Express decimal numbers to a given number of decimal places</li>
+                                    </ol>
+                                </div>
+                            </details>
                         </section>
                         
                         <!-- Significant Figures Section -->
                         <section id="significant-figures" class="lesson-section">
-                            <h2 class="section-title">
-                                <i class="fas fa-hashtag"></i> Significant Figures
-                            </h2>
+                            <details class="lesson-section quick-test-section">
+                                <summary>
+                                    <h2 class="section-title">
+                                        <i class="fas fa-edit"></i> Significant Figures
+                                    </h2>
+                                </summary>
 
-                            <div class="concept-box highlight-box">
-                                <h3 class="subsection-title">
-                                    <i class="fas fa-info-circle"></i> What are Significant Figures?
-                                </h3>
-                                <p>
-                                    Significant figures are the digits in a number that carry meaning contributing to its precision. This includes all digits except:
-                                </p>
-                                <ul>
-                                    <li>Leading zeros (zeros before the first non-zero digit)</li>
-                                    <li>Trailing zeros when they are merely placeholders (unless specified by a decimal point)</li>
-                                </ul>
-
-                                <h3 class="subsection-title">
-                                    <i class="fas fa-ruler"></i> Rules for Significant Figures
-                                </h3>
-                                <ol>
-                                    <li>All non-zero digits are significant (1-9)</li>
-                                    <li>Zeros between non-zero digits are significant</li>
-                                    <li>Leading zeros are not significant</li>
-                                    <li>Trailing zeros in a decimal number are significant</li>
-                                    <li>Trailing zeros in a whole number without a decimal point may or may not be significant</li>
-                                </ol>
-                                <div class="math-example">
-                                    <p><strong>Example:</strong> Identify the significant figures in 0.00456</p>
-                                    <p>Solution: The significant figures are 4, 5, and 6 (the leading zeros are not significant)</p>
+                                <div class="concept-box">
+                                    <h3 class="subsection-title">
+                                        <i class="fas fa-globe"></i> Main Idea
+                                    </h3>
+                                    <p>To express a number to a given number of significant figures:</p>
+                                    <ol>
+                                        <li>Count the number of significant figures needed</li>
+                                        <li>Identify the digit at the position where you'll round</li>
+                                        <li>Look at the next digit (the first non-significant digit)</li>
+                                        <li>If it's 5 or more, round up the last significant digit</li>
+                                        <li>If it's less than 5, keep the last significant digit unchanged</li>
+                                        <li>Replace any remaining digits with zeros if necessary (for numbers without decimal points)</li>
+                                    </ol>
                                 </div>
-                            </div>
+                            </details>
 
-                            <!-- Lesson Video embed 
+                            <!-- Lesson Video embed -->
                             <div class="video-embed">
                                 <h4>
                                     <i class="fas fa-video"></i> Video Lesson
                                 </h4>
                                 <div class="video-description">
-                                    <p>Watch this comprehensive explanation on the lesson with worked examples.</p>
+                                    <p>Watch this comprehensive explanation on significant figures with worked examples.</p>
                                 </div>
                                 <div class="video-container">
                                     <iframe 
-                                        src="https://www.youtube.com/embed/3I_enewAVQ0" 
+                                        src="https://www.youtube.com/embed/0eoIQ70lfxI" 
                                         title="YouTube video player" 
                                         frameborder="0" 
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                                         allowfullscreen>
                                     </iframe>
                                 </div>
-                                <div class="video-description">
-                                    <p>Kindly subscribe to our channel for more educational content.</p>
-                                </div>
-                            </div>-->
-                            
-                            <div class="concept-box">
-                                <h3 class="subsection-title">
-                                    <i class="fas fa-calculator"></i> Expressing Numbers to Significant Figures
-                                </h3>
-                                <p>To express a number to a given number of significant figures:</p>
-                                <ol>
-                                    <li>Count the number of significant figures needed</li>
-                                    <li>Look at the next digit after the last significant figure</li>
-                                    <li>If it's 5 or more, round up the last significant figure</li>
-                                    <li>If it's less than 5, keep the last significant figure the same</li>
-                                </ol>
-                            </div>
-                        </section>
-
-                        <!-- Significant Figures: Examples -->
-                        <div class="practice-header">
-                            <i class="fas fa-pen-fancy"></i>
-                            <h2>Examples</h2>
-                        </div>
-                        <div class="practice-problems">
-                            <div class="problem-card">
-                                <h3>Question 1</h3>
-                                <p>
-                                    Express 45,678 to 3 significant figures
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong><u>Solution:</u></strong></p>
-                                    \[ 45,678 \rightarrow 45,700 \]
-                                    (The 6 is the third significant figure, and we look at the next digit 7 which is ≥5, so we round up, that is, add 
-                                    1 to 6)  <br> 
-                                    (6 + 1 = 7)
-                                </div>
-                            </div>
-                            <div class="problem-card">
-                                <h3>Question 2</h3>
-                                <p>
-                                    Express 0.0342567 to 5 significant figures.
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong>Solution:</strong></p>
-                                    <p>
-                                        Number given: 0.0342567 <br>
-                                        Number of significant figures required $\Rightarrow$ 5 significant figures <br>
-                                        Required significant figures $\Rightarrow$ 3, 4, 2, 5 and 6   <br>
-                                        Immediate right digit $\Rightarrow$ 7 <br>
-                                        Rounding off last required digit $\Rightarrow$ (add 1 to 6) <br>
-                                        $\Rightarrow$ 0.0342567 $\approx$ 0.034257 to 5 s.f <br>
-                                        \(\therefore\) <u>0.0342567 rounded to 5 siginificant figures is 0.034257</u>.
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="problem-card">
-                                <h3>Question 3</h3>
-                                <p>
-                                    Express 0.0023456 to 2 significant figures
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong>Solution:</strong></p>
-                                    <p>
-                                        \[ 0.0023456 \rightarrow 0.0023 \]
-                                        (The 3 is the second significant figure, and we look at the next digit 4 which is $<$5, so we keep the 3)
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="problem-card">
-                                <h3>Question 4</h3>
-                                <p>
-                                    Express 987.654 to 4 significant figures.
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong>Solution:</strong></p>
-                                    <p>
-                                        \[ 987.654 \rightarrow 987.7 \]
-                                        (The 6 is the fourth significant figure, and we look at the next digit to its right, 5 which is $≥5$, 
-                                        so we add 1 to 6)
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="problem-card">
-                                <h3>Question 5</h3>
-                                <p><strong>(B.E.C.E 1993)</strong></p>
-                                <p>
-                                    Write 39.9748 km correct to three significant figures.
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong>Solution:</strong></p>
-                                    <p>
-                                        Number given: 39.9748 km <br>
-                                        Number of significant figures required: 3 <br>
-                                        The first three significant figures are 3, 9, and 9.<br>
-                                        The next digit is 7 (immediately after the third significant figure).<br>
-                                        Since 7 is greater than or equal to 5, we round up the last significant figure (9).<br>
-                                        Rounding up 9 gives 10, so we carry 1 to the previous digit:<br>
-                                        39.9748 $\rightarrow$ 40.0 (to 3 significant figures)<br>
-                                        <strong>$\therefore$ 39.9748 km correct to three significant figures is <u>40.0 km</u>.</strong>
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Practice Section -->
-                        <section class="practice-section">
-                            <div class="practice-header">
-                                <i class="fas fa-pen-fancy"></i>
-                                <h2>Practice Exercise</h2>
+                                
                             </div>
                             
-                            <div class="practice-problems">
-                                <div class="problem-card">
-                                    <h3>Question 1</h3>
-                                    <p>Write \(3560\) to 5 significant figures</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
-                                        <p>
+                            <details class="lesson-content-toggle practice-section lesson-practice">
+                                <summary class="practice-header">
+                                    <i class="fas fa-pen-fancy"></i>
+                                    <span class="practice-title">Practice Exercise</span>
+                                </summary>
 
-                                        </p>
+                                <div class="practice-problems">
+                                    <div class="problem-card">
+                                        <h3>Question 1</h3>
+                                        <p>Express 0.567 to 5 significant figures</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>Solution:</p>
+                                            <p>Watch the video below for a clearer understanding of the question.</p>
+                                            <div class="video-container">
+                                                <iframe 
+                                                    src="https://www.youtube.com/embed/ADReI0QFdqo" 
+                                                    title="YouTube video player" 
+                                                    frameborder="0" 
+                                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                                    allowfullscreen>
+                                                </iframe>
+                                            </div>
+                                            <p>
+                                                $0.567 \approx 0.56700$ to 5 significant figures.
+                                            </p>
+                                        </div>
                                     </div>
-                                </div>
-                                <div class="problem-card">
-                                    <h3>Question 2</h3>
-                                    <p>Write 39.9748 km to 7 significant figures.</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
+                                    
+                                    <div class="problem-card">
+                                        <h3>Question 2</h3>
+                                        <p>Express 987.654 to 4 significant figures.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>Solution:</p>
+                                            <p>Watch the video below for a clearer understanding of the question.</p>
+                                            <div class="video-container">
+                                                <iframe 
+                                                    src="https://www.youtube.com/embed/6w-iDeVZAhM" 
+                                                    title="YouTube video player" 
+                                                    frameborder="0" 
+                                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                                    allowfullscreen>
+                                                </iframe>
+                                            </div>
+                                            <p>
+                                                $987.654 \approx 987.7$ to 4 significant figures.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="problem-card">
+                                        <h3>Question 3</h3>
+                                        <p>Correct 0.003858 to three significant figures.</p>
+                                        <p><strong>[B.E.C.E 2006]</strong></p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>Solution:</p>
+                                            <p>Watch the video below for a clearer understanding of the question.</p>
+                                            <div class="video-container">
+                                                <iframe 
+                                                    src="https://www.youtube.com/embed/2mxOXH9_Um4" 
+                                                    title="YouTube video player" 
+                                                    frameborder="0" 
+                                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                                    allowfullscreen>
+                                                </iframe>
+                                            </div>
+                                            <p>
+                                                $0.003858 \approx 0.00386$ to 3 significant figures.
+                                            </p>
+                                            <br>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="problem-card">
+                                        <h3>Question 4</h3>
+                                        <p>Express 0.0005897 to 5 significant figures</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>Solution:</p>
+                                            <p>Watch the video below for a clearer understanding of the question.</p>
+                                            <div class="video-container">
+                                                <iframe 
+                                                    src="https://www.youtube.com/embed/cB8SxS_3x_0" 
+                                                    title="YouTube video player" 
+                                                    frameborder="0" 
+                                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                                    allowfullscreen>
+                                                </iframe>
+                                            </div>
+                                            <p>
+                                                $0.0005897 \approx 0.00058970$ to 5 significant figures.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="problem-card">
+                                        <h3>Question 5</h3>
+                                        <p>Express 1.99876 to three significant figures</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>Solution:</p>
+                                            <p>Watch the video below for a clearer understanding of the question.</p>
+                                            <div class="video-container">
+                                                <iframe 
+                                                    src="https://www.youtube.com/embed/nnPEN62sEkg" 
+                                                    title="YouTube video player" 
+                                                    frameborder="0" 
+                                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                                    allowfullscreen>
+                                                </iframe>
+                                            </div>
+                                            <p>
+                                                $1.99876 \approx 2.00$ to 3 significant figures.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 6</h3>
                                         <p>
+                                            Express 45,678 to 3 significant figures
+                                        </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong><u>Solution:</u></strong></p>
+                                            \[ 45,678 \rightarrow 45,700 \]
+                                            (The 6 is the third significant figure, and we look at the next digit 7 which is ≥5, so we round up, that is, add 
+                                            1 to 6)  <br> 
+                                            (6 + 1 = 7)
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 7</h3>
+                                        <p>
+                                            Express 0.0342567 to 5 significant figures.
+                                        </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong>Solution:</strong></p>
+                                            <p>
+                                                Number given: 0.0342567 <br>
+                                                Number of significant figures required $\Rightarrow$ 5 significant figures <br>
+                                                Required significant figures $\Rightarrow$ 3, 4, 2, 5 and 6   <br>
+                                                Immediate right digit $\Rightarrow$ 7 <br>
+                                                Rounding off last required digit $\Rightarrow$ (add 1 to 6) <br>
+                                                $\Rightarrow$ 0.0342567 $\approx$ 0.034257 to 5 s.f <br>
+                                                \(\therefore\) <u>0.0342567 rounded to 5 siginificant figures is 0.034257</u>.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 8</h3>
+                                        <p>
+                                            Express 0.0023456 to 2 significant figures
+                                        </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong>Solution:</strong></p>
+                                            <p>
+                                                \[ 0.0023456 \rightarrow 0.0023 \]
+                                                (The 3 is the second significant figure, and we look at the next digit 4 which is $<$5, so we keep the 3)
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 9</h3>
+                                        <p>
+                                            Express 987.654 to 4 significant figures.
+                                        </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong>Solution:</strong></p>
+                                            <p>
+                                                \[ 987.654 \rightarrow 987.7 \]
+                                                (The 6 is the fourth significant figure, and we look at the next digit to its right, 5 which is $≥5$, 
+                                                so we add 1 to 6)
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 10</h3>
+                                        <p><strong>(B.E.C.E 1993)</strong></p>
+                                        <p>
+                                            Write 39.9748 km correct to three significant figures.
+                                        </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong>Solution:</strong></p>
+                                            <p>
+                                                Number given: 39.9748 km <br>
+                                                Number of significant figures required: 3 <br>
+                                                The first three significant figures are 3, 9, and 9.<br>
+                                                The next digit is 7 (immediately after the third significant figure).<br>
+                                                Since 7 is greater than or equal to 5, we round up the last significant figure (9).<br>
+                                                Rounding up 9 gives 10, so we carry 1 to the previous digit:<br>
+                                                39.9748 $\rightarrow$ 40.0 (to 3 significant figures)<br>
+                                                <strong>$\therefore$ 39.9748 km correct to three significant figures is <u>40.0 km</u>.</strong>
+                                            </p>
+                                        </div>
+                                    </div>
 
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="problem-card">
-                                    <h3>Question 3</h3>
-                                    <p>Express 0.0043216 to 5 significant figures.</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
-                                        <p>
+                                    <div class="problem-card">
+                                        <h3>Question 11</h3>
+                                        <p>Write \(3560\) to 5 significant figures</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
 
-                                        </p>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 12</h3>
+                                        <p>Write 39.9748 km to 7 significant figures.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
+
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 13</h3>
+                                        <p>Express 0.0043216 to 5 significant figures.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
+
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 14</h3>
+                                        <p>Write \(356.07\) to 5 significant figures.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
+                                                
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 15</h3>
+                                        <p>Write \(4687.02\) to 5 significant figures.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
+                                                
+                                            </p>
+                                        </div>
                                     </div>
                                 </div>
-                                <div class="problem-card">
-                                    <h3>Question 4</h3>
-                                    <p>Write \(356.07\) to 5 significant figures.</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
-                                        <p>
-                                            
-                                        </p>
-                                    </div>
+                                
+                                <div class="cta-box">
+                                    <p>Ready for more challenges?</p>
+                                    <a href="#quick-test" class="cta-button">
+                                        <i class="fas fa-arrow-right"></i> Full Practice Set
+                                    </a>
                                 </div>
-                                <div class="problem-card">
-                                    <h3>Question 5</h3>
-                                    <p>Write \(4687.02\) to 5 significant figures.</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
-                                        <p>
-                                            
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="cta-box">
-                                <p>Ready for more challenges?</p>
-                                <a href="#quick-test" class="cta-button">
-                                    <i class="fas fa-arrow-right"></i> Full Practice Set
-                                </a>
-                            </div>
+                            </details>
                         </section>
 
                         <br><br>
 
                         <!-- Decimal Places Section -->
                         <section id="decimal-places" class="lesson-section">
-                            <h2 class="section-title">
-                                <i class="fas fa-decimal-point"></i> Decimal Places
-                            </h2>
+                            <details class="lesson-section quick-test-section">
+                                <summary>
+                                    <h2 class="section-title">
+                                        <i class="fas fa-edit"></i> Decimal Places
+                                    </h2>
+                                </summary>
 
-                            <div class="concept-box highlight-box">
-                                <h3 class="subsection-title">
-                                    <i class="fas fa-info-circle"></i> What are Decimal Places?
-                                </h3>
-                                <p>
-                                    Decimal places refer to the number of digits after the decimal point in a number. When we express a number to a certain number of decimal places, we're specifying how precise we want the number to be.
-                                </p>
-                                
-                                <div class="math-example">
-                                    <p><strong>Example</strong> The number 3.14159 has 5 decimal places</p>
+                                <div class="concept-box">
+                                    <h3 class="subsection-title">
+                                        <i class="fas fa-globe"></i> Main Idea
+                                    </h3>
+                                    <ol>
+                                        <li>Count the digits after the decimal point</li>
+                                        <li>Identify the digit at the specified decimal place</li>
+                                        <li>Look at the next digit (the first non-included digit)</li>
+                                        <li>If it's 5 or more, round up the last decimal digit</li>
+                                        <li>If it's less than 5, keep the last decimal digit unchanged</li>
+                                        <li>Drop any remaining digits after the specified decimal places</li>
+                                    </ol>
                                 </div>
+                            </details>
 
-                                <h3 class="subsection-title">
-                                    <i class="fas fa-ruler"></i> Rules for Decimal Places
-                                </h3>
-                                <ol>
-                                    <li>Count the number of digits after the decimal point</li>
-                                    <li>To round to a certain number of decimal places, look at the next digit</li>
-                                    <li>If it's 5 or more, round up the last decimal digit</li>
-                                    <li>If it's less than 5, keep the last decimal digit the same</li>
-                                </ol>
-                            </div>
-
-                            <!-- Lesson Video embed 
+                            <!-- Lesson Video embed -->
                             <div class="video-embed">
                                 <h4>
                                     <i class="fas fa-video"></i> Video Lesson
                                 </h4>
+                                <div class="video-description">
+                                    <p>Watch this comprehensive explanation on decimal places with worked examples.</p>
+                                </div>
                                 <div class="video-container">
                                     <iframe 
-                                        src="https://www.youtube.com/embed/VIDEO_ID" 
+                                        src="https://www.youtube.com/embed/sizJZCltJh0" 
                                         title="YouTube video player" 
                                         frameborder="0" 
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                                         allowfullscreen>
                                     </iframe>
                                 </div>
+                            </div>
+                            
+                            <!-- Lesson Video embed 
+                            <div class="video-embed lesson-block">
+                                <h4><i class="fas fa-video"></i> Video Lesson</h4>
                                 <div class="video-description">
-                                    <p>Watch this comprehensive explanation on decimal places with worked examples.</p>
+                                    <p>Watch this comprehensive explanation on the lesson with worked examples.</p>
+                                </div>
+
+                                PAYWALL
+                                <div class="paywall-box"
+                                    data-lesson="decimal-places-by-sir-emma"
+                                    data-price="5"
+                                    data-video="https://www.youtube.com/embed/sizJZCltJh0">
+                                    
+                                    <p><strong>This video lesson is locked.</strong></p>
+                                    <p>Pay Gh₵ 5.00 to watch the full lesson.</p>
+                                    <button class="payBtn">Pay & Watch</button>
+                                </div>
+                                
+
+                                 VIDEO 
+                                <div class="video-container" style="display:none;">
+                                    <iframe width="100%" height="315" allowfullscreen></iframe>
+                                </div>
+                                
+                                <div class="video-description">
+                                    <p>This helps us to bring you more lessons.</p>
                                 </div>
                             </div>
                             -->
                             
-                            <div class="concept-box">
-                                <h3 class="subsection-title">
-                                    <i class="fas fa-calculator"></i> Expressing Numbers to Decimal Places
-                                </h3>
-                                <p>To express a number to a given number of decimal places:</p>
-                                <ol>
-                                    <li>Identify the digit at the required decimal place</li>
-                                    <li>Look at the next digit (the one immediately to its right)</li>
-                                    <li>If it's 5 or more, round up the identified digit</li>
-                                    <li>If it's less than 5, keep the identified digit the same</li>
-                                </ol>
-                            </div>
-                        </section>
+                            <details class="lesson-content-toggle practice-section lesson-practice">
+                                <summary class="practice-header">
+                                    <i class="fas fa-pen-fancy"></i>
+                                    <span class="practice-title">Practice Exercise</span>
+                                </summary>
 
-                        <!-- Significant Figures: Examples -->
-                        <div class="practice-header">
-                            <i class="fas fa-pen-fancy"></i>
-                            <h2>Examples</h2>
-                        </div>
-                        <div class="practice-problems">
-                            <div class="problem-card">
-                                <h3>Question 1</h3>
-                                <p>
-                                    Express 2.71828 to 2 decimal places
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong><u>Solution:</u></strong></p>
-                                    \[ 2.71828 \rightarrow 2.72 \]
-                                    (The 1 is at the second decimal place, and we look at the next digit 8 which is $≥5$, so we round up)
-                                </div>
-                            </div>
-                            <div class="problem-card">
-                                <h3>Question 2</h3>
-                                <p>
-                                    Express 15.9876 to 3 decimal places
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong>Solution:</strong></p>
-                                    \[ 15.9876 \rightarrow 15.988 \]
-                                    (The 7 is at the third decimal place, and we look at the next digit 6 which is ≥5, so we round up)
-                                </div>
-                            </div>
-                            <div class="problem-card">
-                                <h3>Question 3</h3>
-                                <p>
-                                    Express 0.12345 to 4 decimal places
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong>Solution:</strong></p>
-                                    \[ 0.12345 \rightarrow 0.1235 \]
-                                    (The 4 is at the fourth decimal place, and we look at the next digit 5 which is ≥5, so we round up)
-                                </div>
-                            </div>
-                            <div class="problem-card">
-                                <h3>Question 4</h3>
-                                <p>
-                                    Express 98.7654 to 1 decimal place
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong>Solution:</strong></p>
-                                    \[ 98.7654 \rightarrow 98.8 \]
-                                    (The 7 is at the first decimal place, and we look at the next digit 6 which is ≥5, so we round up)
-                                </div>
-                            </div>
-                            <div class="problem-card">
-                                <h3>Question 5</h3>
-                                <p>
-                                    Express 7.65432 to 4 decimal places
-                                </p>
-                                <button class="solution-toggle">Show Solution</button>
-                                <div class="solution">
-                                    <p><strong>Solution:</strong></p>
-                                    \[ 7.65432 \rightarrow 7.6543 \]
-                                    (The 3 is at the fourth decimal place, and we look at the next digit 2 which is &lt;5, so we keep the 3)
-                                </div>
-                            </div>
-                        </div>
+                                <div class="practice-problems">
+                                    <div class="problem-card">
+                                        <h3>Question 1</h3>
+                                        <p>Correct 0.02751 to 3 decimal places</p>
+                                        <p><strong>[B.E.C.E 2011]</strong></p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>Solution:</p>
+                                            <p>
+                                                $0.02751 \approx 0.028$ to 3 decimal places.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="problem-card">
+                                        <h3>Question 2</h3>
+                                        <p>Express 3.14159 to 3 decimal places</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>Solution:</p>
+                                            <p>
+                                                $3.14159 \approx 3.142$ to 3 decimal places.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="problem-card">
+                                        <h3>Question 3</h3>
+                                        <p>Correct 5178.3426 to 2 decimal places</p>
+                                        <p><strong>[B.E.C.E 2016]</strong></p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution"> 
+                                            <p>Solution:</p>
+                                            <p>
+                                                $5178.3426 \approx 5178.34$ to 2 decimal places.
+                                            </p>
+                                            <br>
 
-                        <!-- Practice Section -->
-                        <section class="practice-section">
-                            <div class="practice-header">
-                                <i class="fas fa-pen-fancy"></i>
-                                <h2>Practice Exercise</h2>
-                            </div>
-                            
-                            <div class="practice-problems">
-                                <div class="problem-card">
-                                    <h3>Question 1</h3>
-                                    <p>Express 5.6789 to 2 decimal places.</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
+                                            <p>Watch the video below for a clearer understanding of the question.</p>
+                                            <div class="video-container">
+                                                <iframe 
+                                                    src="https://www.youtube.com/embed/lAfmaM7_OaI" 
+                                                    title="YouTube video player" 
+                                                    frameborder="0" 
+                                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                                    allowfullscreen>
+                                                </iframe>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="problem-card">
+                                        <h3>Question 4</h3>
+                                        <p>Express 1234 to 3 decimal places</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>Solution:</p>
+                                            <p>
+                                                $1234 \approx 1234.000$ to 3 decimal places.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="problem-card">
+                                        <h3>Question 5</h3>
+                                        <p>Express the number 745.9674 correct to 3 decimal places</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>Solution:</p>
+                                            <p>
+                                                $745.9674 \approx 745.967$ to 3 decimal places.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="problem-card">
+                                        <h3>Question 1</h3>
                                         <p>
-
+                                            Express 2.71828 to 2 decimal places
                                         </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong><u>Solution:</u></strong></p>
+                                            \[ 2.71828 \rightarrow 2.72 \]
+                                            (The 1 is at the second decimal place, and we look at the next digit 8 which is $≥5$, so we round up)
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 2</h3>
+                                        <p>
+                                            Express 15.9876 to 3 decimal places
+                                        </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong>Solution:</strong></p>
+                                            \[ 15.9876 \rightarrow 15.988 \]
+                                            (The 7 is at the third decimal place, and we look at the next digit 6 which is ≥5, so we round up)
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 3</h3>
+                                        <p>
+                                            Express 0.12345 to 4 decimal places
+                                        </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong>Solution:</strong></p>
+                                            \[ 0.12345 \rightarrow 0.1235 \]
+                                            (The 4 is at the fourth decimal place, and we look at the next digit 5 which is ≥5, so we round up)
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 4</h3>
+                                        <p>
+                                            Express 98.7654 to 1 decimal place
+                                        </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong>Solution:</strong></p>
+                                            \[ 98.7654 \rightarrow 98.8 \]
+                                            (The 7 is at the first decimal place, and we look at the next digit 6 which is ≥5, so we round up)
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 5</h3>
+                                        <p>
+                                            Express 7.65432 to 4 decimal places
+                                        </p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p><strong>Solution:</strong></p>
+                                            \[ 7.65432 \rightarrow 7.6543 \]
+                                            (The 3 is at the fourth decimal place, and we look at the next digit 2 which is &lt;5, so we keep the 3)
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 1</h3>
+                                        <p>Express 5.6789 to 2 decimal places.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
+
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 2</h3>
+                                        <p>Express 0.004321 to 3 decimal places.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
+
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 3</h3>
+                                        <p>Express 123.456789 to 4 decimal places.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
+
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 4</h3>
+                                        <p>Express 0.99999 to 3 decimal places.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
+                                                
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="problem-card">
+                                        <h3>Question 5</h3>
+                                        <p>Express 12.34567 to 1 decimal place.</p>
+                                        <button class="solution-toggle">Show Solution</button>
+                                        <div class="solution">
+                                            <p>
+
+                                            </p>
+                                        </div>
                                     </div>
                                 </div>
-                                <div class="problem-card">
-                                    <h3>Question 2</h3>
-                                    <p>Express 0.004321 to 3 decimal places.</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
-                                        <p>
-
-                                        </p>
-                                    </div>
+                                
+                                <div class="cta-box">
+                                    <p>Ready for more challenges?</p>
+                                    <a href="#quick-test" class="cta-button">
+                                        <i class="fas fa-arrow-right"></i> Full Practice Set
+                                    </a>
                                 </div>
-                                <div class="problem-card">
-                                    <h3>Question 3</h3>
-                                    <p>Express 123.456789 to 4 decimal places.</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
-                                        <p>
-
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="problem-card">
-                                    <h3>Question 4</h3>
-                                    <p>Express 0.99999 to 3 decimal places.</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
-                                        <p>
-                                            
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="problem-card">
-                                    <h3>Question 5</h3>
-                                    <p>Express 12.34567 to 1 decimal place.</p>
-                                    <button class="solution-toggle">Show Solution</button>
-                                    <div class="solution">
-                                        <p>
-
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="cta-box">
-                                <p>Ready for more challenges?</p>
-                                <a href="#quick-test" class="cta-button">
-                                    <i class="fas fa-arrow-right"></i> Full Practice Set
-                                </a>
-                            </div>
+                            </details>
                         </section>
 
                         <br><br>
 
-                        <!-- Math Challenge Game -->
-                        <section id="quick-test" class="lesson-section">
-                            <h2 class="section-title">
-                                <i class="fas fa-trophy"></i> Math Challenge
-                            </h2>
-                            <div class="speed-game">
-                                <div class="game-header">
-                                    <h4>
-                                        <i class="fas fa-hourglass-half"></i> Timed Test in 7 Levels
-                                    </h4>
-                                    <p class="game-description">Test your math skills through progressively challenging levels</p>
-                                </div>
-                                
-                                <div class="game-card">
-                                    <div id="game-container">
-                                        <!-- Game screens will be inserted here by JavaScript -->
+                        <!-- Test Instructions -->
+                        <details id="quick-test" class="lesson-section quick-test-section">
+                            <summary>
+                                <h2 class="section-title">
+                                    <i class="fas fa-book-open"></i> Quick Test
+                                </h2>
+                            </summary>
+
+                            <div class="test-instructions">
+                                <p>This section contains 100 multiple choice questions. You have 60 minutes to complete it.</p>
+                                <p>Each question has four options labeled A to D. Select the correct answer for each question.</p>
+                            </div>
+                        </details>
+                        
+                        <!-- Section A -->
+                        <section id="section-a" class="lesson-section">
+                            <div class="test-container">
+                                <div class="timer-container">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill"></div>
                                     </div>
+                                    <span id="timer-display">60:00</span>
                                 </div>
-                                
-                                <div class="game-footer">
-                                    <p><i class="fas fa-info-circle"></i> Each level has 20 questions. Need 17 correct to advance.</p>
+
+                                <div id="test-warning" style="display: none;"></div>
+                                <div id="test-content"></div>
+
+                                <div class="test-navigation">
+                                    <button id="prev-btn" class="nav-btn" disabled>Previous</button>
+                                    <span id="question-counter">Question 1 of 100</span>
+                                    <button id="next-btn" class="nav-btn">Next</button>
+                                </div>
+
+                                <div class="test-controls">
+                                    <button id="submit-btn" class="control-btn">Submit Test</button>
+                                </div>
+                            </div>
+
+                            <div id="results-section" style="display: none;">
+                                <div class="test-instructions">
+                                    <h3>Your Test Results</h3>
+                                    <p id="score-display">You scored 0 out of 100</p>
+                                </div>
+
+                                <div id="results-content"></div>
+
+                                <div class="test-controls">
+                                    <button id="review-btn" class="control-btn">Review All Questions</button>
+                                </div>
+                            </div>
+
+                            <!-- Hidden question bank in HTML -->
+                            <div id="question-bank" style="display: none;">
+                                <!-- Question 1 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 1</h3>
+                                        <p>Express 5,432 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">5,400</div>
+                                    <div class="option" data-correct="false">5,500</div>
+                                    <div class="option" data-correct="false">5,430</div>
+                                    <div class="option" data-correct="false">5,000</div>
+                                </div>
+                                <!-- Question 2 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 2</h3>
+                                        <p>Express 0.009876 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.0098</div>
+                                    <div class="option" data-correct="true">0.0099</div>
+                                    <div class="option" data-correct="false">0.00987</div>
+                                    <div class="option" data-correct="false">0.01</div>
+                                </div>
+                                <!-- Question 3 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 3</h3>
+                                        <p>Express 123.456 to 1 decimal place.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">123.4</div>
+                                    <div class="option" data-correct="false">123.45</div>
+                                    <div class="option" data-correct="true">123.5</div>
+                                    <div class="option" data-correct="false">123.46</div>
+                                </div>
+                                <!-- Question 4 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 4</h3>
+                                        <p>Express 0.0007894 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.00078</div>
+                                    <div class="option" data-correct="true">0.00079</div>
+                                    <div class="option" data-correct="false">0.0008</div>
+                                    <div class="option" data-correct="false">0.000789</div>
+                                </div>
+                                <!-- Question 5 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 5</h3>
+                                        <p>Express 67,891 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">67,800</div>
+                                    <div class="option" data-correct="false">68,000</div>
+                                    <div class="option" data-correct="true">67,900</div>
+                                    <div class="option" data-correct="false">67,890</div>
+                                </div>
+                                <!-- Question 6 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 6</h3>
+                                        <p>Express 8.7654 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">8.76</div>
+                                    <div class="option" data-correct="true">8.77</div>
+                                    <div class="option" data-correct="false">8.75</div>
+                                    <div class="option" data-correct="false">8.765</div>
+                                </div>
+                                <!-- Question 7 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 7</h3>
+                                        <p>Express 0.05678 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.057</div>
+                                    <div class="option" data-correct="false">0.05</div>
+                                    <div class="option" data-correct="false">0.06</div>
+                                    <div class="option" data-correct="true">0.06</div>
+                                </div>
+                                <!-- Question 8 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 8</h3>
+                                        <p>Express 345.678 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">340</div>
+                                    <div class="option" data-correct="true">350</div>
+                                    <div class="option" data-correct="false">346</div>
+                                    <div class="option" data-correct="false">345.7</div>
+                                </div>
+                                <!-- Question 9 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 9</h3>
+                                        <p>Express 0.12345 to 3 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.123</div>
+                                    <div class="option" data-correct="true">0.123</div>
+                                    <div class="option" data-correct="false">0.124</div>
+                                    <div class="option" data-correct="false">0.12</div>
+                                </div>
+                                <!-- Question 10 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 10</h3>
+                                        <p>Express 9,876 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">9,800</div>
+                                    <div class="option" data-correct="false">9,900</div>
+                                    <div class="option" data-correct="true">10,000</div>
+                                    <div class="option" data-correct="false">9,000</div>
+                                </div>
+                                <!-- Question 11 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 11</h3>
+                                        <p>Express 0.04567 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.045</div>
+                                    <div class="option" data-correct="false">0.0457</div>
+                                    <div class="option" data-correct="false">0.0456</div>
+                                    <div class="option" data-correct="true">0.046</div>
+                                </div>
+                                <!-- Question 12 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 12</h3>
+                                        <p>Express 789.123 to 1 decimal place.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">789.1</div>
+                                    <div class="option" data-correct="false">789.12</div>
+                                    <div class="option" data-correct="false">789.13</div>
+                                    <div class="option" data-correct="true">789.1</div>
+                                </div>
+                                <!-- Question 13 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 13</h3>
+                                        <p>Express 0.0001234 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.00012</div>
+                                    <div class="option" data-correct="false">0.00012</div>
+                                    <div class="option" data-correct="false">0.00013</div>
+                                    <div class="option" data-correct="false">0.000123</div>
+                                </div>
+                                <!-- Question 14 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 14</h3>
+                                        <p>Express 56,789 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">56,700</div>
+                                    <div class="option" data-correct="true">56,800</div>
+                                    <div class="option" data-correct="false">56,789</div>
+                                    <div class="option" data-correct="false">56,900</div>
+                                </div>
+                                <!-- Question 15 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 15</h3>
+                                        <p>Express 3.14159 to 4 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">3.1415</div>
+                                    <div class="option" data-correct="true">3.1416</div>
+                                    <div class="option" data-correct="false">3.141</div>
+                                    <div class="option" data-correct="false">3.142</div>
+                                </div>
+                                <!-- Question 16 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 16</h3>
+                                        <p>Express 0.09999 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.09</div>
+                                    <div class="option" data-correct="false">0.10</div>
+                                    <div class="option" data-correct="true">0.1</div>
+                                    <div class="option" data-correct="false">0.099</div>
+                                </div>
+                                <!-- Question 17 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 17</h3>
+                                        <p>Express 2,345 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">2,300</div>
+                                    <div class="option" data-correct="false">2,340</div>
+                                    <div class="option" data-correct="false">2,350</div>
+                                    <div class="option" data-correct="false">2,345</div>
+                                </div>
+                                <!-- Question 18 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 18</h3>
+                                        <p>Express 0.00789 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.00789</div>
+                                    <div class="option" data-correct="false">0.0078</div>
+                                    <div class="option" data-correct="false">0.00790</div>
+                                    <div class="option" data-correct="false">0.008</div>
+                                </div>
+                                <!-- Question 19 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 19</h3>
+                                        <p>Express 123.4567 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">123.45</div>
+                                    <div class="option" data-correct="true">123.46</div>
+                                    <div class="option" data-correct="false">123.44</div>
+                                    <div class="option" data-correct="false">123.47</div>
+                                </div>
+                                <!-- Question 20 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 20</h3>
+                                        <p>Express 0.0005678 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.0005</div>
+                                    <div class="option" data-correct="true">0.0006</div>
+                                    <div class="option" data-correct="false">0.00057</div>
+                                    <div class="option" data-correct="false">0.00056</div>
+                                </div>
+                                <!-- Question 21 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 21</h3>
+                                        <p>Express 0.003456 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.0034</div>
+                                    <div class="option" data-correct="false">0.00345</div>
+                                    <div class="option" data-correct="true">0.0035</div>
+                                    <div class="option" data-correct="false">0.00346</div>
+                                </div>
+                                <!-- Question 22 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 22</h3>
+                                        <p>Express 789.654 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">789.65</div>
+                                    <div class="option" data-correct="false">789.66</div>
+                                    <div class="option" data-correct="true">789.65</div>
+                                    <div class="option" data-correct="false">789.64</div>
+                                </div>
+                                <!-- Question 23 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 23</h3>
+                                        <p>Express 0.0009876 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.0009</div>
+                                    <div class="option" data-correct="false">0.00099</div>
+                                    <div class="option" data-correct="true">0.001</div>
+                                    <div class="option" data-correct="false">0.00098</div>
+                                </div>
+                                <!-- Question 24 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 24</h3>
+                                        <p>Express 12,345 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">12,300</div>
+                                    <div class="option" data-correct="true">12,300</div>
+                                    <div class="option" data-correct="false">12,350</div>
+                                    <div class="option" data-correct="false">12,400</div>
+                                </div>
+                                <!-- Question 25 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 25</h3>
+                                        <p>Express 0.123456 to 4 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.1235</div>
+                                    <div class="option" data-correct="false">0.1234</div>
+                                    <div class="option" data-correct="false">0.12345</div>
+                                    <div class="option" data-correct="false">0.12346</div>
+                                </div>
+                                <!-- Question 26 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 26</h3>
+                                        <p>Express 456.789 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">400</div>
+                                    <div class="option" data-correct="false">460</div>
+                                    <div class="option" data-correct="false">457</div>
+                                    <div class="option" data-correct="true">500</div>
+                                </div>
+                                <!-- Question 27 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 27</h3>
+                                        <p>Express 0.04567 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.0456</div>
+                                    <div class="option" data-correct="false">0.046</div>
+                                    <div class="option" data-correct="false">0.045</div>
+                                    <div class="option" data-correct="true">0.0457</div>
+                                </div>
+                                <!-- Question 28 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 28</h3>
+                                        <p>Express 3.9999 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">3.99</div>
+                                    <div class="option" data-correct="true">4.00</div>
+                                    <div class="option" data-correct="false">4.0</div>
+                                    <div class="option" data-correct="false">3.98</div>
+                                </div>
+                                <!-- Question 29 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 29</h3>
+                                        <p>Express 0.00012345 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.00012</div>
+                                    <div class="option" data-correct="true">0.00012</div>
+                                    <div class="option" data-correct="false">0.00013</div>
+                                    <div class="option" data-correct="false">0.000123</div>
+                                </div>
+                                <!-- Question 30 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 30</h3>
+                                        <p>Express 98,765 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">100,000</div>
+                                    <div class="option" data-correct="false">90,000</div>
+                                    <div class="option" data-correct="false">99,000</div>
+                                    <div class="option" data-correct="false">98,000</div>
+                                </div>
+                                <!-- Question 31 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 31</h3>
+                                        <p>Express 0.56789 to 3 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.567</div>
+                                    <div class="option" data-correct="true">0.568</div>
+                                    <div class="option" data-correct="false">0.569</div>
+                                    <div class="option" data-correct="false">0.56</div>
+                                </div>
+                                <!-- Question 32 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 32</h3>
+                                        <p>Express 1,234 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">1,200</div>
+                                    <div class="option" data-correct="true">1,200</div>
+                                    <div class="option" data-correct="false">1,230</div>
+                                    <div class="option" data-correct="false">1,240</div>
+                                </div>
+                                <!-- Question 33 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 33</h3>
+                                        <p>Express 0.0098765 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.009</div>
+                                    <div class="option" data-correct="false">0.0099</div>
+                                    <div class="option" data-correct="true">0.01</div>
+                                    <div class="option" data-correct="false">0.0098</div>
+                                </div>
+                                <!-- Question 34 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 34</h3>
+                                        <p>Express 567.891 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">560</div>
+                                    <div class="option" data-correct="false">568</div>
+                                    <div class="option" data-correct="true">570</div>
+                                    <div class="option" data-correct="false">567.9</div>
+                                </div>
+                                <!-- Question 35 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 35</h3>
+                                        <p>Express 0.0004567 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.000456</div>
+                                    <div class="option" data-correct="true">0.000457</div>
+                                    <div class="option" data-correct="false">0.00046</div>
+                                    <div class="option" data-correct="false">0.00045</div>
+                                </div>
+                                <!-- Question 36 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 36</h3>
+                                        <p>Express 23.4567 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">23.45</div>
+                                    <div class="option" data-correct="true">23.46</div>
+                                    <div class="option" data-correct="false">23.44</div>
+                                    <div class="option" data-correct="false">23.47</div>
+                                </div>
+                                <!-- Question 37 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 37</h3>
+                                        <p>Express 0.000789 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.0008</div>
+                                    <div class="option" data-correct="false">0.0007</div>
+                                    <div class="option" data-correct="false">0.00079</div>
+                                    <div class="option" data-correct="false">0.00078</div>
+                                </div>
+                                <!-- Question 38 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 38</h3>
+                                        <p>Express 345.6789 to 4 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">345.6</div>
+                                    <div class="option" data-correct="true">345.7</div>
+                                    <div class="option" data-correct="false">345.68</div>
+                                    <div class="option" data-correct="false">345.679</div>
+                                </div>
+                                <!-- Question 39 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 39</h3>
+                                        <p>Express 0.123456 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.12</div>
+                                    <div class="option" data-correct="true">0.12</div>
+                                    <div class="option" data-correct="false">0.13</div>
+                                    <div class="option" data-correct="false">0.123</div>
+                                </div>
+                                <!-- Question 40 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 40</h3>
+                                        <p>Express 9,876.543 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">9,870</div>
+                                    <div class="option" data-correct="true">9,880</div>
+                                    <div class="option" data-correct="false">9,900</div>
+                                    <div class="option" data-correct="false">9,876</div>
+                                </div>
+                                <!-- Question 41 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 41</h3>
+                                        <p>Express 0.004321 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.0043</div>
+                                    <div class="option" data-correct="false">0.00432</div>
+                                    <div class="option" data-correct="false">0.004</div>
+                                    <div class="option" data-correct="true">0.0043</div>
+                                </div>
+                                <!-- Question 42 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 42</h3>
+                                        <p>Express 12,987 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">13,000</div>
+                                    <div class="option" data-correct="true">13,000</div>
+                                    <div class="option" data-correct="false">12,900</div>
+                                    <div class="option" data-correct="false">12,980</div>
+                                </div>
+                                <!-- Question 43 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 43</h3>
+                                        <p>Express 0.07891 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.08</div>
+                                    <div class="option" data-correct="true">0.08</div>
+                                    <div class="option" data-correct="false">0.079</div>
+                                    <div class="option" data-correct="false">0.07</div>
+                                </div>
+                                <!-- Question 44 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 44</h3>
+                                        <p>Express 456.789 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">456.79</div>
+                                    <div class="option" data-correct="false">456.78</div>
+                                    <div class="option" data-correct="true">456.79</div>
+                                    <div class="option" data-correct="false">456.8</div>
+                                </div>
+                                <!-- Question 45 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 45</h3>
+                                        <p>Express 0.00056789 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.00057</div>
+                                    <div class="option" data-correct="false">0.00056</div>
+                                    <div class="option" data-correct="true">0.00057</div>
+                                    <div class="option" data-correct="false">0.0006</div>
+                                </div>
+                                <!-- Question 46 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 46</h3>
+                                        <p>Express 89,765 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">89,800</div>
+                                    <div class="option" data-correct="false">89,000</div>
+                                    <div class="option" data-correct="false">90,000</div>
+                                    <div class="option" data-correct="true">90,000</div>
+                                </div>
+                                <!-- Question 47 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 47</h3>
+                                        <p>Express 0.1234567 to 4 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.1234</div>
+                                    <div class="option" data-correct="false">0.12345</div>
+                                    <div class="option" data-correct="false">0.1235</div>
+                                    <div class="option" data-correct="true">0.1235</div>
+                                </div>
+                                <!-- Question 48 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 48</h3>
+                                        <p>Express 234.567 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">234.6</div>
+                                    <div class="option" data-correct="false">230</div>
+                                    <div class="option" data-correct="true">230</div>
+                                    <div class="option" data-correct="false">240</div>
+                                </div>
+                                <!-- Question 49 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 49</h3>
+                                        <p>Express 0.00098765 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.00099</div>
+                                    <div class="option" data-correct="false">0.000988</div>
+                                    <div class="option" data-correct="true">0.000988</div>
+                                    <div class="option" data-correct="false">0.000987</div>
+                                </div>
+                                <!-- Question 50 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 50</h3>
+                                        <p>Express 7,654 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">7,700</div>
+                                    <div class="option" data-correct="true">7,700</div>
+                                    <div class="option" data-correct="false">7,600</div>
+                                    <div class="option" data-correct="false">7,650</div>
+                                </div>
+                                <!-- Question 51 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 51</h3>
+                                        <p>Express 0.045678 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.05</div>
+                                    <div class="option" data-correct="false">0.05</div>
+                                    <div class="option" data-correct="false">0.046</div>
+                                    <div class="option" data-correct="false">0.045</div>
+                                </div>
+                                <!-- Question 52 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 52</h3>
+                                        <p>Express 123.456 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">123.46</div>
+                                    <div class="option" data-correct="true">123.46</div>
+                                    <div class="option" data-correct="false">123.45</div>
+                                    <div class="option" data-correct="false">123.5</div>
+                                </div>
+                                <!-- Question 53 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 53</h3>
+                                        <p>Express 0.000123456 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.00012</div>
+                                    <div class="option" data-correct="false">0.00013</div>
+                                    <div class="option" data-correct="true">0.00012</div>
+                                    <div class="option" data-correct="false">0.000123</div>
+                                </div>
+                                <!-- Question 54 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 54</h3>
+                                        <p>Express 56,789 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">57,000</div>
+                                    <div class="option" data-correct="false">56,800</div>
+                                    <div class="option" data-correct="false">56,700</div>
+                                    <div class="option" data-correct="true">57,000</div>
+                                </div>
+                                <!-- Question 55 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 55</h3>
+                                        <p>Express 0.987654 to 3 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.988</div>
+                                    <div class="option" data-correct="true">0.988</div>
+                                    <div class="option" data-correct="false">0.987</div>
+                                    <div class="option" data-correct="false">0.99</div>
+                                </div>
+                                <!-- Question 56 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 56</h3>
+                                        <p>Express 2,345 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">2,000</div>
+                                    <div class="option" data-correct="true">2,000</div>
+                                    <div class="option" data-correct="false">2,300</div>
+                                    <div class="option" data-correct="false">2,400</div>
+                                </div>
+                                <!-- Question 57 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 57</h3>
+                                        <p>Express 0.00045678 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.00046</div>
+                                    <div class="option" data-correct="false">0.00046</div>
+                                    <div class="option" data-correct="false">0.00045</div>
+                                    <div class="option" data-correct="false">0.000457</div>
+                                </div>
+                                <!-- Question 58 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 58</h3>
+                                        <p>Express 789.1234 to 3 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">789.123</div>
+                                    <div class="option" data-correct="true">789.123</div>
+                                    <div class="option" data-correct="false">789.124</div>
+                                    <div class="option" data-correct="false">789.12</div>
+                                </div>
+                                <!-- Question 59 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 59</h3>
+                                        <p>Express 0.056789 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.057</div>
+                                    <div class="option" data-correct="false">0.056</div>
+                                    <div class="option" data-correct="true">0.057</div>
+                                    <div class="option" data-correct="false">0.05</div>
+                                </div>
+                                <!-- Question 60 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 60</h3>
+                                        <p>Express 123,456 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">120,000</div>
+                                    <div class="option" data-correct="false">123,000</div>
+                                    <div class="option" data-correct="true">120,000</div>
+                                    <div class="option" data-correct="false">124,000</div>
+                                </div>
+                                <!-- Question 61 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 61</h3>
+                                        <p>Express 0.0003456 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.00034</div>
+                                    <div class="option" data-correct="false">0.000346</div>
+                                    <div class="option" data-correct="true">0.00035</div>
+                                    <div class="option" data-correct="false">0.0003</div>
+                                </div>
+                                <!-- Question 62 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 62</h3>
+                                        <p>Express 12,345.678 to 4 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">12,340</div>
+                                    <div class="option" data-correct="true">12,350</div>
+                                    <div class="option" data-correct="false">12,346</div>
+                                    <div class="option" data-correct="false">12,345.7</div>
+                                </div>
+                                <!-- Question 63 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 63</h3>
+                                        <p>Express 0.98765 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.99</div>
+                                    <div class="option" data-correct="false">0.98</div>
+                                    <div class="option" data-correct="false">0.987</div>
+                                    <div class="option" data-correct="false">0.988</div>
+                                </div>
+                                <!-- Question 64 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 64</h3>
+                                        <p>Express 456.1234 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">456</div>
+                                    <div class="option" data-correct="false">456</div>
+                                    <div class="option" data-correct="false">456.1</div>
+                                    <div class="option" data-correct="false">457</div>
+                                </div>
+                                <!-- Question 65 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 65</h3>
+                                        <p>Express 0.00056789 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.000568</div>
+                                    <div class="option" data-correct="false">0.00057</div>
+                                    <div class="option" data-correct="false">0.00056</div>
+                                    <div class="option" data-correct="true">0.000568</div>
+                                </div>
+                                <!-- Question 66 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 66</h3>
+                                        <p>Express 789.6543 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">789.65</div>
+                                    <div class="option" data-correct="false">789.66</div>
+                                    <div class="option" data-correct="false">789.64</div>
+                                    <div class="option" data-correct="true">789.65</div>
+                                </div>
+                                <!-- Question 67 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 67</h3>
+                                        <p>Express 0.0456789 to 4 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.04568</div>
+                                    <div class="option" data-correct="true">0.04568</div>
+                                    <div class="option" data-correct="false">0.0457</div>
+                                    <div class="option" data-correct="false">0.0456</div>
+                                </div>
+                                <!-- Question 68 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 68</h3>
+                                        <p>Express 123,456.789 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">120,000</div>
+                                    <div class="option" data-correct="false">123,000</div>
+                                    <div class="option" data-correct="false">120,000</div>
+                                    <div class="option" data-correct="false">124,000</div>
+                                </div>
+                                <!-- Question 69 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 69</h3>
+                                        <p>Express 0.000123456 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.000123</div>
+                                    <div class="option" data-correct="false">0.000124</div>
+                                    <div class="option" data-correct="false">0.00012</div>
+                                    <div class="option" data-correct="false">0.000123</div>
+                                </div>
+                                <!-- Question 70 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 70</h3>
+                                        <p>Express 567.8912 to 1 decimal place.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">567.8</div>
+                                    <div class="option" data-correct="false">567.89</div>
+                                    <div class="option" data-correct="true">567.9</div>
+                                    <div class="option" data-correct="false">568.0</div>
+                                </div>
+                                <!-- Question 71 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 71</h3>
+                                        <p>Express 0.00987654 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.0099</div>
+                                    <div class="option" data-correct="false">0.00988</div>
+                                    <div class="option" data-correct="false">0.00987</div>
+                                    <div class="option" data-correct="true">0.0099</div>
+                                </div>
+                                <!-- Question 72 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 72</h3>
+                                        <p>Express 234.5678 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">235</div>
+                                    <div class="option" data-correct="true">235</div>
+                                    <div class="option" data-correct="false">234.6</div>
+                                    <div class="option" data-correct="false">234.57</div>
+                                </div>
+                                <!-- Question 73 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 73</h3>
+                                        <p>Express 0.00078912 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.00079</div>
+                                    <div class="option" data-correct="true">0.00079</div>
+                                    <div class="option" data-correct="false">0.0008</div>
+                                    <div class="option" data-correct="false">0.00078</div>
+                                </div>
+                                <!-- Question 74 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 74</h3>
+                                        <p>Express 789.12345 to 4 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">789.1235</div>
+                                    <div class="option" data-correct="false">789.123</div>
+                                    <div class="option" data-correct="false">789.124</div>
+                                    <div class="option" data-correct="false">789.1234</div>
+                                </div>
+                                <!-- Question 75 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 75</h3>
+                                        <p>Express 0.056789 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.06</div>
+                                    <div class="option" data-correct="false">0.05</div>
+                                    <div class="option" data-correct="true">0.06</div>
+                                    <div class="option" data-correct="false">0.057</div>
+                                </div>
+                                <!-- Question 76 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 76</h3>
+                                        <p>Express 123.4567 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">123</div>
+                                    <div class="option" data-correct="false">123.5</div>
+                                    <div class="option" data-correct="false">124</div>
+                                    <div class="option" data-correct="false">123</div>
+                                </div>
+                                <!-- Question 77 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 77</h3>
+                                        <p>Express 0.000456789 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.00046</div>
+                                    <div class="option" data-correct="false">0.000457</div>
+                                    <div class="option" data-correct="false">0.00045</div>
+                                    <div class="option" data-correct="false">0.00046</div>
+                                </div>
+                                <!-- Question 78 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 78</h3>
+                                        <p>Express 789.6543 to 1 decimal place.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">789.65</div>
+                                    <div class="option" data-correct="false">789.6</div>
+                                    <div class="option" data-correct="false">789.7</div>
+                                    <div class="option" data-correct="true">789.7</div>
+                                </div>
+                                <!-- Question 79 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 79</h3>
+                                        <p>Express 0.045678 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.045</div>
+                                    <div class="option" data-correct="false">0.046</div>
+                                    <div class="option" data-correct="true">0.046</div>
+                                    <div class="option" data-correct="false">0.0457</div>
+                                </div>
+                                <!-- Question 80 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 80</h3>
+                                        <p>Express 123,456.789 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">120,000</div>
+                                    <div class="option" data-correct="false">123,000</div>
+                                    <div class="option" data-correct="true">123,000</div>
+                                    <div class="option" data-correct="false">124,000</div>
+                                </div>
+                                <!-- Question 81 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 81</h3>
+                                        <p>Express 0.00023456 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.00023</div>
+                                    <div class="option" data-correct="false">0.00024</div>
+                                    <div class="option" data-correct="false">0.000234</div>
+                                    <div class="option" data-correct="false">0.00023</div>
+                                </div>
+                                <!-- Question 82 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 82</h3>
+                                        <p>Express 456.7891 to 3 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">456.789</div>
+                                    <div class="option" data-correct="true">456.789</div>
+                                    <div class="option" data-correct="false">456.790</div>
+                                    <div class="option" data-correct="false">456.78</div>
+                                </div>
+                                <!-- Question 83 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 83</h3>
+                                        <p>Express 0.0456789 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.046</div>
+                                    <div class="option" data-correct="false">0.0457</div>
+                                    <div class="option" data-correct="false">0.046</div>
+                                    <div class="option" data-correct="false">0.045</div>
+                                </div>
+                                <!-- Question 84 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 84</h3>
+                                        <p>Express 789.1234 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">789.1</div>
+                                    <div class="option" data-correct="false">789.12</div>
+                                    <div class="option" data-correct="true">789.12</div>
+                                    <div class="option" data-correct="false">789.13</div>
+                                </div>
+                                <!-- Question 85 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 85</h3>
+                                        <p>Express 0.00056789 to 4 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.0005679</div>
+                                    <div class="option" data-correct="false">0.0005679</div>
+                                    <div class="option" data-correct="false">0.000568</div>
+                                    <div class="option" data-correct="false">0.000567</div>
+                                </div>
+                                <!-- Question 86 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 86</h3>
+                                        <p>Express 123,456 to 1 significant figure.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">123,000</div>
+                                    <div class="option" data-correct="false">100,000</div>
+                                    <div class="option" data-correct="true">100,000</div>
+                                    <div class="option" data-correct="false">120,000</div>
+                                </div>
+                                <!-- Question 87 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 87</h3>
+                                        <p>Express 0.00987654 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">0.00988</div>
+                                    <div class="option" data-correct="false">0.0099</div>
+                                    <div class="option" data-correct="false">0.00988</div>
+                                    <div class="option" data-correct="false">0.00987</div>
+                                </div>
+                                <!-- Question 88 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 88</h3>
+                                        <p>Express 234.5678 to 4 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">234.568</div>
+                                    <div class="option" data-correct="false">234.6</div>
+                                    <div class="option" data-correct="true">234.6</div>
+                                    <div class="option" data-correct="false">234.57</div>
+                                </div>
+                                <!-- Question 89 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 89</h3>
+                                        <p>Express 0.00078912 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.0008</div>
+                                    <div class="option" data-correct="false">0.000789</div>
+                                    <div class="option" data-correct="true">0.000789</div>
+                                    <div class="option" data-correct="false">0.00079</div>
+                                </div>
+                                <!-- Question 90 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 90</h3>
+                                        <p>Express 789.12345 to 3 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">789.124</div>
+                                    <div class="option" data-correct="false">789.123</div>
+                                    <div class="option" data-correct="true">789.123</div>
+                                    <div class="option" data-correct="false">789.12</div>
+                                </div>
+                                <!-- Question 91 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 91</h3>
+                                        <p>Express 0.056789 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.056</div>
+                                    <div class="option" data-correct="false">0.06</div>
+                                    <div class="option" data-correct="true">0.06</div>
+                                    <div class="option" data-correct="false">0.057</div>
+                                </div>
+                                <!-- Question 92 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 92</h3>
+                                        <p>Express 123.4567 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">124</div>
+                                    <div class="option" data-correct="false">120</div>
+                                    <div class="option" data-correct="true">120</div>
+                                    <div class="option" data-correct="false">123</div>
+                                </div>
+                                <!-- Question 93 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 93</h3>
+                                        <p>Express 0.000456789 to 3 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.00046</div>
+                                    <div class="option" data-correct="false">0.000457</div>
+                                    <div class="option" data-correct="true">0.000457</div>
+                                    <div class="option" data-correct="false">0.000456</div>
+                                </div>
+                                <!-- Question 94 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 94</h3>
+                                        <p>Express 789.6543 to 3 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">789.65</div>
+                                    <div class="option" data-correct="false">789.654</div>
+                                    <div class="option" data-correct="true">789.654</div>
+                                    <div class="option" data-correct="false">789.655</div>
+                                </div>
+                                <!-- Question 95 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 95</h3>
+                                        <p>Express 0.045678 to 4 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.0457</div>
+                                    <div class="option" data-correct="false">0.04568</div>
+                                    <div class="option" data-correct="true">0.04568</div>
+                                    <div class="option" data-correct="false">0.0456</div>
+                                </div>
+                                <!-- Question 96 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 96</h3>
+                                        <p>Express 123,456.789 to 4 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">123,456.8</div>
+                                    <div class="option" data-correct="false">123,500</div>
+                                    <div class="option" data-correct="true">123,500</div>
+                                    <div class="option" data-correct="false">123,460</div>
+                                </div>
+                                <!-- Question 97 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 97</h3>
+                                        <p>Express 0.000123456 to 4 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.000123</div>
+                                    <div class="option" data-correct="false">0.0001235</div>
+                                    <div class="option" data-correct="true">0.0001235</div>
+                                    <div class="option" data-correct="false">0.0001234</div>
+                                </div>
+                                <!-- Question 98 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 98</h3>
+                                        <p>Express 567.8912 to 2 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="true">570</div>
+                                    <div class="option" data-correct="false">568</div>
+                                    <div class="option" data-correct="false">567.9</div>
+                                    <div class="option" data-correct="false">570</div>
+                                </div>
+                                <!-- Question 99 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 99</h3>
+                                        <p>Express 0.00987654 to 4 significant figures.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">0.009877</div>
+                                    <div class="option" data-correct="true">0.00988</div>
+                                    <div class="option" data-correct="false">0.009876</div>
+                                    <div class="option" data-correct="false">0.0099</div>
+                                </div>
+                                <!-- Question 100 -->
+                                <div class="question" data-solution="">
+                                    <div class="question-text">
+                                        <h3>Question 100</h3>
+                                        <p>Express 234.5678 to 2 decimal places.</p>
+                                    </div>
+                                    <div class="option" data-correct="false">234.6</div>
+                                    <div class="option" data-correct="false">234.57</div>
+                                    <div class="option" data-correct="true">234.57</div>
+                                    <div class="option" data-correct="false">234.56</div>
                                 </div>
                             </div>
                         </section>
