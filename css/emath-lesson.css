@@ -424,6 +424,31 @@ a {
 }
 
 /* Sections */
+.accordion-controls {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: var(--space-md);
+}
+
+.accordion-toggle-all {
+    border: 1px solid var(--primary);
+    border-radius: var(--border-radius-sm);
+    background: transparent;
+    color: var(--primary);
+    cursor: pointer;
+    font: inherit;
+    padding: var(--space-xs) var(--space-md);
+}
+
+.accordion-toggle-all:hover {
+    background-color: rgba(57, 47, 93, 0.1);
+}
+
+.accordion-toggle-all:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 3px;
+}
+
 .lesson-section {
     margin-bottom: var(--space-xl);
 }
@@ -437,20 +462,40 @@ a {
 }
 
 .quick-test-section > summary {
+    padding: var(--space-md) var(--space-lg);
+    background: var(--primary);
+}
+
+.quick-test-section > summary .section-title {
+    color: var(--light);
+}
+
+.quick-test-section > summary .section-title i,
+.quick-test-section > summary::after {
+    color: var(--secondary);
+}
+
+.quick-test-section[open] > summary {
+    border-bottom: 3px solid var(--secondary);
+}
+
+.quick-test-section .test-container {
+    border: 1px solid rgba(62, 47, 93, 0.12);
+}
+
+.lesson-section > summary {
     display: flex;
     align-items: center;
     gap: var(--space-sm);
-    padding: var(--space-md) var(--space-lg);
-    background: var(--primary);
     cursor: pointer;
     list-style: none;
 }
 
-.quick-test-section > summary::-webkit-details-marker {
+.lesson-section > summary::-webkit-details-marker {
     display: none;
 }
 
-.quick-test-section > summary::after {
+.lesson-section > summary::after {
     content: "+";
     flex-shrink: 0;
     color: var(--secondary);
@@ -458,35 +503,54 @@ a {
     line-height: 1;
 }
 
-.quick-test-section[open] > summary {
-    border-bottom: 3px solid var(--secondary);
-}
-
-.quick-test-section[open] > summary::after {
+.lesson-section[open] > summary::after {
     content: "-";
 }
 
-.quick-test-section > summary:focus-visible {
+.lesson-section > summary:focus-visible {
     outline: 3px solid var(--secondary);
-    outline-offset: -3px;
+    outline-offset: 4px;
+    border-radius: var(--border-radius-sm);
 }
 
-.quick-test-section > summary .section-title {
+.lesson-section > summary .section-title {
     flex: 1;
     margin-bottom: 0;
-    color: var(--light);
 }
 
-.quick-test-section > summary .section-title i {
+.lesson-content-toggle {
+    margin-bottom: var(--space-lg);
+}
+
+.lesson-content-toggle > summary {
+    cursor: pointer;
+    color: var(--primary);
+    font-weight: 600;
+    list-style: none;
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid rgba(57, 47, 93, 0.2);
+    border-radius: var(--border-radius-sm);
+}
+
+.lesson-content-toggle > summary::-webkit-details-marker {
+    display: none;
+}
+
+.lesson-content-toggle > summary::after {
+    content: "+";
+    float: right;
     color: var(--secondary);
+    font-size: 2rem;
+    line-height: 1;
 }
 
-.quick-test-section > .concept-box,
-.quick-test-section > .application-cards,
-.quick-test-section > .word-problem,
-.quick-test-section > .test-container,
-.quick-test-section > #results-section {
-    margin: var(--space-lg);
+.lesson-content-toggle[open] > summary::after {
+    content: "-";
+}
+
+.lesson-content-toggle > summary:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 3px;
 }
 
 .section-title {
@@ -652,35 +716,36 @@ a {
     margin-bottom: var(--space-lg);
 }
 
-.lesson-practice > .practice-header {
+.lesson-practice > summary {
     cursor: pointer;
     list-style: none;
     margin-bottom: 0;
 }
 
-.lesson-practice > .practice-header::-webkit-details-marker {
+.lesson-practice > summary::-webkit-details-marker {
     display: none;
 }
 
-.lesson-practice > .practice-header::after {
+.lesson-practice > summary::after {
     content: "+";
     margin-left: auto;
     color: var(--secondary);
-    font-size: 2rem;
+    font-size: 2.4rem;
     line-height: 1;
 }
 
-.lesson-practice[open] > .practice-header {
+.lesson-practice[open] > summary {
     margin-bottom: var(--space-lg);
 }
 
-.lesson-practice[open] > .practice-header::after {
+.lesson-practice[open] > summary::after {
     content: "-";
 }
 
-.lesson-practice > .practice-header:focus-visible {
+.lesson-practice > summary:focus-visible {
     outline: 3px solid var(--secondary);
-    outline-offset: 3px;
+    outline-offset: 4px;
+    border-radius: var(--border-radius-sm);
 }
 
 .practice-title {
@@ -863,7 +928,9 @@ img {
     display: block;
 }
 
-/* Responsive Design */
+/*------------------------------------------------------------
+ Responsive Design 
+ ------------------------------------------------------------*/
 @media (max-width: 1384px) {}
 
 @media (max-width: 1024px) {}
