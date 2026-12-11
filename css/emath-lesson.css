@@ -428,6 +428,67 @@ a {
     margin-bottom: var(--space-xl);
 }
 
+.quick-test-section {
+    overflow: hidden;
+    border: 2px solid var(--secondary);
+    border-radius: var(--border-radius);
+    background: #fffaf0;
+    box-shadow: 0 6px 18px rgba(62, 47, 93, 0.14);
+}
+
+.quick-test-section > summary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-md) var(--space-lg);
+    background: var(--primary);
+    cursor: pointer;
+    list-style: none;
+}
+
+.quick-test-section > summary::-webkit-details-marker {
+    display: none;
+}
+
+.quick-test-section > summary::after {
+    content: "+";
+    flex-shrink: 0;
+    color: var(--secondary);
+    font-size: 2.4rem;
+    line-height: 1;
+}
+
+.quick-test-section[open] > summary {
+    border-bottom: 3px solid var(--secondary);
+}
+
+.quick-test-section[open] > summary::after {
+    content: "-";
+}
+
+.quick-test-section > summary:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: -3px;
+}
+
+.quick-test-section > summary .section-title {
+    flex: 1;
+    margin-bottom: 0;
+    color: var(--light);
+}
+
+.quick-test-section > summary .section-title i {
+    color: var(--secondary);
+}
+
+.quick-test-section > .concept-box,
+.quick-test-section > .application-cards,
+.quick-test-section > .word-problem,
+.quick-test-section > .test-container,
+.quick-test-section > #results-section {
+    margin: var(--space-lg);
+}
+
 .section-title {
     font-size: 2.4rem;
     color: var(--primary);
@@ -589,6 +650,43 @@ a {
     align-items: center;
     gap: var(--space-sm);
     margin-bottom: var(--space-lg);
+}
+
+.lesson-practice > .practice-header {
+    cursor: pointer;
+    list-style: none;
+    margin-bottom: 0;
+}
+
+.lesson-practice > .practice-header::-webkit-details-marker {
+    display: none;
+}
+
+.lesson-practice > .practice-header::after {
+    content: "+";
+    margin-left: auto;
+    color: var(--secondary);
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.lesson-practice[open] > .practice-header {
+    margin-bottom: var(--space-lg);
+}
+
+.lesson-practice[open] > .practice-header::after {
+    content: "-";
+}
+
+.lesson-practice > .practice-header:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 3px;
+}
+
+.practice-title {
+    color: var(--primary);
+    font-size: 2rem;
+    font-weight: 600;
 }
 
 .practice-header i {
