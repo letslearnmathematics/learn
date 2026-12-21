@@ -437,10 +437,10 @@ document.addEventListener("DOMContentLoaded", function() {
                 { name: "Converting Between the Forms of Vectors", url: "./jhs1/geometry/measurement/converting-vector-forms" }
             ],
             "Position and Transformation": [
-                { name: "Reflectional Symmetry", url: "./math-jhs/jhs1/geometry/position-and-transformation/reflectional-symmetry" },
-                { name: "Reflection In A Given Line", url: "./math-jhs/jhs1/geometry/position-and-transformation/reflection-in-a-given-line" },
-                { name: "Translation By A Given Vector", url: "./math-jhs/jhs1/geometry/position-and-transformation/translation-by-a-vector" },
-                { name: "Congruent And Similar Shapes", url: "./math-jhs/jhs1/geometry/position-and-transformation/congruence" }
+                { name: "Reflectional Symmetry", url: "./jhs1/geometry/position-and-transformation/reflectional-symmetry" },
+                { name: "Reflection In A Given Line", url: "./jhs1/geometry/position-and-transformation/reflection-in-a-given-line" },
+                { name: "Translation By A Given Vector", url: "./jhs1/geometry/position-and-transformation/translation-by-a-vector" },
+                { name: "Congruent And Similar Shapes", url: "./jhs1/geometry/position-and-transformation/congruence" }
             ],
             "Data": [
                 { name: "Methods Of Collecting Data", url: "./jhs1/handling-data/data/method-of-collecting-data" },
