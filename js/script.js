@@ -9,8 +9,8 @@ document.addEventListener("DOMContentLoaded", () => {
     /* ============================================================
        1. HAMBURGER MENU
        ============================================================ */
-    const hamburger = document.getElementById("hamburger");
-    const navMenu   = document.getElementById("navMenu");
+    const hamburger = document.getElementById("hamburger") || document.querySelector(".hamburger");
+    const navMenu = document.getElementById("navMenu") || document.querySelector(".nav-menu");
 
     if (hamburger && navMenu) {
         hamburger.addEventListener("click", () => {
