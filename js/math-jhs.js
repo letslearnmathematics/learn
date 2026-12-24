@@ -288,10 +288,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 { name: "Distributive Property", url: "./math-jhs/jhs3/number/number-operations/distributive-property.html" },
                 { name: "Number Operations (Word Problems)", url: "./math-jhs/jhs3/number/number-operations/number-operations-word-problems.html" },
                 { name: "Rounding Solutions to Word Problems", url: "./math-jhs/jhs3/number/number-operations/rounding-solutions-word-problems.html" },
-                { name: "Surds", url: "./math-jhs/jhs3/number/number-operations/surds.html" },
-                { name: "Rules of Surds", url: "./math-jhs/jhs3/number/number-operations/rules-of-surds.html" },
-                { name: "Simplifying Surds", url: "./math-jhs/jhs3/number/number-operations/simplifying-surds.html" },
-                { name: "Approximating Square Roots of Non-Perfect Squares", url: "./math-jhs/jhs3/number/number-operations/approximating-square-roots.html" }
+                { name: "Surds", url: "./math-jhs/jhs3/number/number-operations/surds.html" }
             ],
             "Fractions, Decimals & Percentages": [
                 { name: "Operations on Fractions", url: "./math-jhs/jhs3/number/fractions-decimals-and-percentages/operations-on-fractions.html" },
@@ -553,10 +550,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 { name: "Distributive Property", url: "./jhs3/number/number-operations/distributive-property" },
                 { name: "Number Operations (Word Problems)", url: "./jhs3/number/number-operations/number-operations-word-problems" },
                 { name: "Rounding Solutions to Word Problems", url: "./jhs3/number/number-operations/rounding-solutions-word-problems" },
-                { name: "Surds", url: "./jhs3/number/number-operations/surds" },
-                { name: "Rules of Surds", url: "./jhs3/number/number-operations/rules-of-surds" },
-                { name: "Simplifying Surds", url: "./jhs3/number/number-operations/simplifying-surds" },
-                { name: "Approximating Square Roots of Non-Perfect Squares", url: "./jhs3/number/number-operations/approximating-square-roots" }
+                { name: "Surds", url: "./jhs3/number/number-operations/surds" }
             ],
             "Fractions, Decimals & Percentages": [
                 { name: "Operations on Fractions", url: "./jhs3/number/fractions-decimals-and-percentages/operations-on-fractions" },
