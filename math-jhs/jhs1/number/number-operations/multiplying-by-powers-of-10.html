@@ -87,6 +87,36 @@
                     min-height: 140px;
                 }
             }
+            .scroll-top-btn {
+                position: fixed;
+                right: 3rem;
+                bottom: 3rem;
+                z-index: 999;
+                display: flex;
+                width: 46px;
+                height: 46px;
+                align-items: center;
+                justify-content: center;
+                border: 0;
+                border-radius: 50%;
+                background: var(--primary);
+                color: var(--light);
+                font-size: 1.6rem;
+                cursor: pointer;
+                opacity: 0;
+                visibility: hidden;
+                transform: translateY(10px);
+                transition: opacity 0.3s, visibility 0.3s, transform 0.3s;
+            }
+            .scroll-top-btn.visible {
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
+            }
+            .scroll-top-btn:hover {
+                background: var(--secondary);
+                transform: translateY(-3px);
+            }
         </style>
     </head>
     <body>
@@ -541,6 +571,7 @@
                                             of zeros (0) present in the power of 10.
                                         </p>
                                     </div>
+                                    
                                     <!---->
                                     <div class="point">
                                         <h4>Dividing</h4>
@@ -2208,10 +2239,22 @@
         <!-- Paywall -->
         <script src="../../../../js/paywall-system.js" defer></script>
 
-        <!-- Scroll To Top Trigger Button 
+        <!-- Scroll To Top Trigger Button -->
         <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
             <i class="fas fa-arrow-up" aria-hidden="true"></i>
-        </button>-->
+        </button>
+        <script>
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            const updateScrollTopButton = () => {
+                scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+            };
+
+            window.addEventListener('scroll', updateScrollTopButton, { passive: true });
+            scrollTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+            updateScrollTopButton();
+        </script>
 
         <!-- Scripts -->
         <script>
