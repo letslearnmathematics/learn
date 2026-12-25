@@ -43,11 +43,13 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Solution Toggle
     document.querySelectorAll('.solution-toggle').forEach(button => {
+        button.setAttribute('aria-expanded', 'false');
         button.addEventListener('click', function() {
             const solution = this.nextElementSibling;
             const isHidden = solution.style.display === 'none' || !solution.style.display;
             
             solution.style.display = isHidden ? 'block' : 'none';
+            this.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
             this.textContent = isHidden ? 'Hide Solution' : 'Show Solution';
         });
     });
