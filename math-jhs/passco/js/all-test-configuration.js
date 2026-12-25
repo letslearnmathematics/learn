@@ -250,17 +250,15 @@ document.addEventListener('DOMContentLoaded', function () {
             const userAnswer = userAnswers[i];
             const isCorrect = userAnswer !== null && question.options[userAnswer].correct;
             const correctAnswerIndex = question.options.findIndex(opt => opt.correct);
-            const correctAnswerLetter = String.fromCharCode(65 + correctAnswerIndex);
+            const correctAnswerLetter = correctAnswerIndex >= 0 ? String.fromCharCode(65 + correctAnswerIndex) : 'N/A';
 
             resultsHTML += `
                 <div class="result-card ${isCorrect ? 'correct' : 'incorrect'}">
                     <div class="question-preview">${question.question}</div>
                     <div class="user-answer">Your answer: ${userAnswer !== null ? String.fromCharCode(65 + userAnswer) : 'Not answered'}</div>
                     <div class="correct-answer">Correct answer: ${correctAnswerLetter}</div>
-                    <button class="view-solution">View Solution</button>
-                    <div class="solution-video" style="display: none;">
-                        <iframe width="100%" height="315" src="${question.solutionVideo}" frameborder="0" allowfullscreen></iframe>
-                    </div>
+                    <button class="view-solution" data-question-index="${i}" aria-expanded="false">View Solution</button>
+                    <div class="solution-content" hidden></div>
                 </div>
             `;
         }
@@ -271,8 +269,45 @@ document.addEventListener('DOMContentLoaded', function () {
         // Add click event to solution buttons
         document.querySelectorAll('.view-solution').forEach(button => {
             button.addEventListener('click', function() {
-                const video = this.nextElementSibling;
-                video.style.display = video.style.display === 'none' ? 'block' : 'none';
+                const questionIndex = Number(this.dataset.questionIndex);
+                const question = questionBank[questionIndex];
+                const correctAnswerIndex = question.options.findIndex(option => option.correct);
+                const correctAnswer = correctAnswerIndex >= 0 ? question.options[correctAnswerIndex].text : 'Not available';
+                const solutionContent = this.nextElementSibling;
+                const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+                if (isExpanded) {
+                    solutionContent.hidden = true;
+                    solutionContent.replaceChildren();
+                    this.setAttribute('aria-expanded', 'false');
+                    this.textContent = 'View Solution';
+                    return;
+                }
+
+                const videoURL = (question.solutionVideo || '').trim();
+                if (/^https:\/\/[^\s"'<>]+$/i.test(videoURL) && !/\/embed\/example\d*(?:[?#]|$)/i.test(videoURL)) {
+                    const video = document.createElement('div');
+                    video.className = 'solution-video';
+
+                    const iframe = document.createElement('iframe');
+                    iframe.src = videoURL;
+                    iframe.title = `Solution video for question ${questionIndex + 1}`;
+                    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+                    iframe.allowFullscreen = true;
+                    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+                    iframe.loading = 'lazy';
+                    video.appendChild(iframe);
+                    solutionContent.appendChild(video);
+                } else {
+                    const answer = document.createElement('div');
+                    answer.className = 'solution-answer';
+                    answer.innerHTML = `<strong>Correct answer</strong><div>${correctAnswer}</div>`;
+                    solutionContent.appendChild(answer);
+                }
+
+                solutionContent.hidden = false;
+                this.setAttribute('aria-expanded', 'true');
+                this.textContent = 'Hide Solution';
                 renderMathJax();
             });
         });
