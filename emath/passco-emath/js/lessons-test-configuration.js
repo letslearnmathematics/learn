@@ -243,76 +243,110 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function showResults(score) {
-        let resultsHTML = '<div class="results-grid">';
+        const answeredCount = userAnswers.filter(answer => answer !== null).length;
+        const incorrectCount = answeredCount - score;
+        const unansweredCount = totalQuestions - answeredCount;
+        const percentage = totalQuestions ? Math.round((score / totalQuestions) * 100) : 0;
+        const resultsHeading = resultsSection.querySelector('.test-instructions h3');
 
-        for (let i = 0; i < totalQuestions; i++) {
-            const question = questionBank[i];
-            const userAnswer = userAnswers[i];
-            const isCorrect = userAnswer !== null && question.options[userAnswer].correct;
-            const correctAnswerIndex = question.options.findIndex(opt => opt.correct);
-            const correctAnswerLetter = correctAnswerIndex >= 0 ? String.fromCharCode(65 + correctAnswerIndex) : 'N/A';
+        if (resultsHeading) resultsHeading.textContent = 'Test complete';
+        resultsSection.querySelector('.test-instructions').classList.add('results-score-banner');
+        scoreDisplay.textContent = `${score} out of ${totalQuestions} (${percentage}%)`;
+        reviewBtn.textContent = 'Retake Test';
+        reviewBtn.parentElement.classList.add('results-actions');
 
-            resultsHTML += `
-                <div class="result-card ${isCorrect ? 'correct' : 'incorrect'}">
-                    <div class="question-preview">${question.question}</div>
-                    <div class="user-answer">Your answer: ${userAnswer !== null ? String.fromCharCode(65 + userAnswer) : 'Not answered'}</div>
-                    <div class="correct-answer">Correct answer: ${correctAnswerLetter}</div>
-                    <button class="view-solution" data-question-index="${i}" aria-expanded="false">View Solution</button>
-                    <div class="solution-content" hidden></div>
+        resultsContent.innerHTML = `
+            <section class="test-results-overview" aria-label="Test result summary">
+                <p class="results-kicker">Performance summary</p>
+                <p class="results-overview-text">Your answers have been marked. Review the solutions at your own pace.</p>
+                <div class="results-metrics">
+                    <div class="results-metric results-metric-correct">
+                        <strong>${score}</strong>
+                        <span>Correct</span>
+                    </div>
+                    <div class="results-metric results-metric-incorrect">
+                        <strong>${incorrectCount}</strong>
+                        <span>Incorrect</span>
+                    </div>
+                    <div class="results-metric results-metric-unanswered">
+                        <strong>${unansweredCount}</strong>
+                        <span>Unanswered</span>
+                    </div>
                 </div>
-            `;
+                <button class="view-solutions-btn" type="button">
+                    <i class="fas fa-lightbulb" aria-hidden="true"></i> View Solutions
+                </button>
+            </section>
+        `;
+
+        resultsContent.querySelector('.view-solutions-btn').addEventListener('click', () => showSolutionReview(0, score));
+        renderMathJax();
+    }
+
+    function showSolutionReview(index, score) {
+        const question = questionBank[index];
+        const userAnswer = userAnswers[index];
+        const correctAnswerIndex = question.options.findIndex(option => option.correct);
+        const correctAnswerLetter = correctAnswerIndex >= 0 ? String.fromCharCode(65 + correctAnswerIndex) : 'N/A';
+        const correctAnswer = correctAnswerIndex >= 0 ? question.options[correctAnswerIndex].text : 'Not available';
+        const isCorrect = userAnswer !== null && question.options[userAnswer].correct;
+        const videoURL = (question.solutionVideo || '').trim();
+        const hasVideo = /^https:\/\/[^\s"'<>]+$/i.test(videoURL) && !/\/embed\/example\d*(?:[?#]|$)/i.test(videoURL);
+
+        resultsContent.innerHTML = `
+            <article class="solution-review">
+                <header class="solution-review-header">
+                    <div>
+                        <p class="results-kicker">Solution review</p>
+                        <h2>Question ${index + 1} of ${totalQuestions}</h2>
+                    </div>
+                    <span class="review-status ${userAnswer === null ? 'unanswered' : isCorrect ? 'correct' : 'incorrect'}">
+                        ${userAnswer === null ? 'Not answered' : isCorrect ? 'Correct' : 'Incorrect'}
+                    </span>
+                </header>
+                <div class="question-preview">${question.question}</div>
+                <div class="review-answer">
+                    <strong>Your answer</strong>
+                    <div>${userAnswer !== null ? `${String.fromCharCode(65 + userAnswer)}. ${question.options[userAnswer].text}` : 'Not answered'}</div>
+                </div>
+                <div class="solution-content"></div>
+                <nav class="solution-review-nav" aria-label="Solution questions">
+                    <button class="review-nav-btn solution-previous" type="button" ${index === 0 ? 'disabled' : ''}>Previous</button>
+                    <button class="review-back-btn" type="button">Back to Results</button>
+                    <button class="review-nav-btn solution-next" type="button" ${index === totalQuestions - 1 ? 'disabled' : ''}>Next</button>
+                </nav>
+            </article>
+        `;
+
+        const solutionContent = resultsContent.querySelector('.solution-content');
+        if (hasVideo) {
+            const video = document.createElement('div');
+            video.className = 'solution-video';
+
+            const iframe = document.createElement('iframe');
+            iframe.src = videoURL;
+            iframe.title = `Solution video for question ${index + 1}`;
+            iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+            iframe.allowFullscreen = true;
+            iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+            iframe.loading = 'lazy';
+            video.appendChild(iframe);
+            solutionContent.appendChild(video);
+
+            const answer = document.createElement('div');
+            answer.className = 'review-answer correct-review-answer';
+            answer.innerHTML = `<strong>Correct answer (${correctAnswerLetter})</strong><div>${correctAnswer}</div>`;
+            solutionContent.appendChild(answer);
+        } else {
+            const answer = document.createElement('div');
+            answer.className = 'solution-answer';
+            answer.innerHTML = `<strong>Correct answer (${correctAnswerLetter})</strong><div>${correctAnswer}</div>`;
+            solutionContent.appendChild(answer);
         }
 
-        resultsHTML += '</div>';
-        resultsContent.innerHTML = resultsHTML;
-
-        // Add click event to solution buttons
-        document.querySelectorAll('.view-solution').forEach(button => {
-            button.addEventListener('click', function() {
-                const questionIndex = Number(this.dataset.questionIndex);
-                const question = questionBank[questionIndex];
-                const correctAnswerIndex = question.options.findIndex(option => option.correct);
-                const correctAnswer = correctAnswerIndex >= 0 ? question.options[correctAnswerIndex].text : 'Not available';
-                const solutionContent = this.nextElementSibling;
-                const isExpanded = this.getAttribute('aria-expanded') === 'true';
-
-                if (isExpanded) {
-                    solutionContent.hidden = true;
-                    solutionContent.replaceChildren();
-                    this.setAttribute('aria-expanded', 'false');
-                    this.textContent = 'View Solution';
-                    return;
-                }
-
-                const videoURL = (question.solutionVideo || '').trim();
-                if (/^https:\/\/[^\s"'<>]+$/i.test(videoURL) && !/\/embed\/example\d*(?:[?#]|$)/i.test(videoURL)) {
-                    const video = document.createElement('div');
-                    video.className = 'solution-video';
-
-                    const iframe = document.createElement('iframe');
-                    iframe.src = videoURL;
-                    iframe.title = `Solution video for question ${questionIndex + 1}`;
-                    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-                    iframe.allowFullscreen = true;
-                    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-                    iframe.loading = 'lazy';
-                    video.appendChild(iframe);
-                    solutionContent.appendChild(video);
-                } else {
-                    const answer = document.createElement('div');
-                    answer.className = 'solution-answer';
-                    answer.innerHTML = `<strong>Correct answer</strong><div>${correctAnswer}</div>`;
-                    solutionContent.appendChild(answer);
-                }
-
-                solutionContent.hidden = false;
-                this.setAttribute('aria-expanded', 'true');
-                this.textContent = 'Hide Solution';
-                renderMathJax();
-            });
-        });
-
-        // Update MathJax after results are loaded
+        resultsContent.querySelector('.solution-previous').addEventListener('click', () => showSolutionReview(index - 1, score));
+        resultsContent.querySelector('.solution-next').addEventListener('click', () => showSolutionReview(index + 1, score));
+        resultsContent.querySelector('.review-back-btn').addEventListener('click', () => showResults(score));
         renderMathJax();
     }
 
