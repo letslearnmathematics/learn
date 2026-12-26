@@ -338,7 +338,7 @@
                                     </div>
 
                                 </div>
-                            
+
                                 <div class="cta-box">
                                     <p>Ready for more challenges?</p>
                                     <a href="#quick-test" class="cta-button">
@@ -1284,7 +1284,19 @@
                                     <span class="practice-title">Practice Exercise</span>
                                 </summary>
 
-                                <div class="practice-problems">
+                                <div class="practice-progress">
+                                    <div class="practice-progress-copy">
+                                        <span class="practice-progress-title">Your practice journey</span>
+                                        <span data-practice-status aria-live="polite">Loading questions...</span>
+                                    </div>
+                                    <div class="practice-progress-track" role="progressbar" aria-label="Progress through the practice questions" aria-valuemin="0" aria-valuemax="20" aria-valuenow="5">
+                                        <span data-practice-progress></span>
+                                    </div>
+                                </div>
+
+                                <nav class="practice-pagination" data-practice-pagination aria-label="Practice question pages"></nav>
+
+                                <div class="practice-problems" data-practice-list data-page-size="5">
                                     <div class="problem-card">
                                         <h3>Problem 1</h3>
                                         <p>
@@ -1536,6 +1548,8 @@
                                     </div>
 
                                 </div>
+
+                                <nav class="practice-pagination" data-practice-pagination aria-label="Practice question pages"></nav>
                                 
                                 <div class="cta-box">
                                     <p>Ready for more challenges?</p>
@@ -3230,6 +3244,7 @@
         <script src="../../js/paywall-system.js" defer></script>
 
         <!-- JavaScript Files -->
+        <script src="../js/practice-pagination.js" defer></script>
         <script src="../js/lessons-test-configuration.js"></script>
         <script src="../js/wassce-tests-general.js"></script>
         <script src="../js/passco-modal-general.js"></script>
@@ -3260,6 +3275,7 @@
                         MathJax.typesetPromise().catch(err => console.log('MathJax typeset error:', err));
                     });
                 }
+
             });
         </script>
 
