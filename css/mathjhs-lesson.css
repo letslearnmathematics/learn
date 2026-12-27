@@ -764,6 +764,97 @@ a {
     gap: var(--space-md);
 }
 
+.practice-progress {
+    margin-bottom: var(--space-md);
+    padding: var(--space-md);
+    border: 1px solid rgba(149, 27, 88, 0.14);
+    border-radius: var(--border-radius);
+    background: linear-gradient(135deg, rgba(149, 27, 88, 0.08), rgba(246, 156, 0, 0.1));
+}
+
+.practice-progress-copy {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-sm);
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.practice-progress-title {
+    color: var(--accent);
+}
+
+.practice-progress-track {
+    height: 0.8rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background-color: rgba(62, 47, 93, 0.12);
+}
+
+.practice-progress-track span {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--accent), var(--secondary));
+    transition: width 0.3s ease;
+}
+
+.practice-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+    margin: var(--space-md) 0;
+}
+
+.practice-page-numbers {
+    display: flex;
+    gap: var(--space-xs);
+}
+
+.practice-pagination button {
+    min-width: 40px;
+    min-height: 40px;
+    padding: 0 var(--space-sm);
+    border: 1px solid rgba(62, 47, 93, 0.18);
+    border-radius: var(--border-radius-sm);
+    background-color: var(--light);
+    color: var(--primary);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.practice-pagination button:hover:not(:disabled),
+.practice-pagination button[aria-current="page"] {
+    border-color: var(--primary);
+    background-color: var(--primary);
+    color: var(--light);
+}
+
+.practice-pagination button:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 2px;
+}
+
+.practice-pagination button:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+.practice-problems .problem-card[hidden] {
+    display: none;
+}
+
+.practice-section [data-practice-list] {
+    scroll-margin-top: 100px;
+}
+
 .problem-card {
     background-color: var(--light);
     padding: var(--space-md);
@@ -799,6 +890,24 @@ a {
     background-color: rgba(57, 47, 93, 0.05);
     border-radius: var(--border-radius-sm);
     display: none;
+}
+
+@media (max-width: 480px) {
+    .practice-progress-copy {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: var(--space-xs);
+    }
+
+    .practice-pagination {
+        gap: 0.4rem;
+    }
+
+    .practice-pagination button {
+        min-width: 36px;
+        min-height: 36px;
+        padding: 0 0.7rem;
+    }
 }
 
 /* CTA Box */

@@ -55,6 +55,16 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         });
 
+        const beforeSelector = practiceList.dataset.practiceBefore;
+        if (beforeSelector) {
+            const target = document.querySelector(beforeSelector);
+            if (target) {
+                target.before(section);
+            } else {
+                console.error(`Practice pagination could not find ${beforeSelector}.`);
+            }
+        }
+
         const cards = Array.from(practiceList.querySelectorAll('.problem-card'));
         cards.forEach((card, index) => {
             const heading = card.querySelector('h3');
